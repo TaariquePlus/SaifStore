@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SaifStore launcher foreground: the logo brief, as a vector — a
+     download arrow landing inside an open bag. White bag + indigo arrow
+     on the indigo background. The mark spans x 31..77, y 38..82 of the
+     108dp canvas (~43% wide) so it sits inside the adaptive-icon safe
+     zone (SaifNote v2 lesson: a foreground filling ~96% gets cut off).
+     No ?attr/ references — this app has no AppCompat theme (AAPT fails
+     on them); colours are literal here, tinted at runtime elsewhere. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Open bag body (white). -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,49h46v26a7,7 0 0,1 -7,7h-32a7,7 0 0,1 -7,-7z" />
+    <!-- Bag handles (white strokes). -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M42,49v-5a6,6 0 0,1 12,0v5" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M56,49v-5a6,6 0 0,1 12,0v5" />
+    <!-- Download arrow (indigo, inside the bag). -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4F46E5"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M54,57V72" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4F46E5"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M47,65L54,73L61,65" />
+</vector>

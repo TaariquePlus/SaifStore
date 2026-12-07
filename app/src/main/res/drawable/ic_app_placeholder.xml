@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder app icon (seed catalog rows have no icon URLs yet —
+     the Play client will supply them). Neutral grey bag glyph. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#CAC4D0"
+        android:pathData="M12,20h24v14a4,4 0 0,1 -4,4h-16a4,4 0 0,1 -4,-4z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#CAC4D0"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M18,20v-3a3,3 0 0,1 6,0v3" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#CAC4D0"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,24v7" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#CAC4D0"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20.5,28L24,31.5L27.5,28" />
+</vector>
