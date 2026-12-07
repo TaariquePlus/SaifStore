@@ -484,11 +484,12 @@ fun AppDetailsScreen(viewModel: StoreViewModel, nav: NavController, pkg: String)
     var showManualDownload by remember { mutableStateOf(false) }
     var showUninstallConfirm by remember { mutableStateOf(false) }
 
-    if (blocked != null) {
+    val blockedMsg = blocked
+    if (blockedMsg != null) {
         AlertDialog(
             onDismissRequest = { viewModel.downloadBlockedMessage.value = null },
             title = { Text("Can't download yet", color = StoreTokens.Text) },
-            text = { Text(blocked, color = StoreTokens.TextMuted) },
+            text = { Text(blockedMsg, color = StoreTokens.TextMuted) },
             confirmButton = {
                 TextButton(onClick = { viewModel.downloadBlockedMessage.value = null }) {
                     Text("Got it", color = StoreTokens.Accent)

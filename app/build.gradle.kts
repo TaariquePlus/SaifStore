@@ -45,6 +45,8 @@ android {
     }
     buildFeatures {
         compose = true
+        // About screen reads the version from BuildConfig.
+        buildConfig = true
     }
     packaging {
         resources {

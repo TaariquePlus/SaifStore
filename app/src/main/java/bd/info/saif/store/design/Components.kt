@@ -100,9 +100,9 @@ fun StoreTopBar(
 @Composable
 fun PrimaryButton(
     text: String,
-    onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    enabled: Boolean = true
+    enabled: Boolean = true,
+    onClick: () -> Unit
 ) {
     Button(
         onClick = onClick,
@@ -123,8 +123,8 @@ fun PrimaryButton(
 @Composable
 fun SecondaryButton(
     text: String,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit
 ) {
     OutlinedButton(
         onClick = onClick,
@@ -139,9 +139,9 @@ fun SecondaryButton(
 @Composable
 fun GhostButton(
     text: String,
-    onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    color: Color = StoreTokens.Accent
+    color: Color = StoreTokens.Accent,
+    onClick: () -> Unit
 ) {
     TextButton(onClick = onClick, modifier = modifier) {
         Text(text, color = color, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
