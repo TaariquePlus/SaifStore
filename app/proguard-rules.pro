@@ -29,3 +29,9 @@
 
 # --- Coil ----------------------------------------------------------------
 # Coil's own consumer rules cover it; nothing app-specific to keep.
+
+# --- Tink (via androidx.security:security-crypto) -----------------------
+# R8 fails on the missing errorprone annotations Tink references
+# (com.google.errorprone.annotations.CanIgnoreReturnValue and friends).
+# They are compile-time annotations only — never needed at runtime.
+-dontwarn com.google.errorprone.annotations.**
