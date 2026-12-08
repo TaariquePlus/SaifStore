@@ -36,6 +36,14 @@
             </intent-filter>
         </activity>
 
+        <!-- WorkManager foreground service (DownloadWorker): the dataSync
+             type is required by lint (SpecifyForegroundServiceType) and by
+             Android 14+ for foreground download work. -->
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:foregroundServiceType="dataSync"
+            tools:node="merge" />
+
         <!-- PackageInstaller session status callbacks. -->
         <receiver
             android:name=".install.InstallStatusReceiver"
